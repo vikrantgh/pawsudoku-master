@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pawsudoku Master · Terms of Use</title>
+    <style>
+      :root {
+        --ink: #3b2a2e;
+        --soft: #6d5658;
+        --cream: #fff4e2;
+        --paper: #fffaf1;
+        --coral: #f0686a;
+        --teal: #2e8c8c;
+        --sun: #ffd45c;
+        --lav: #9c8fd6;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        background: var(--paper);
+        color: var(--ink);
+        font: 16px/1.75 -apple-system, "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+      }
+
+      .dusk {
+        position: relative;
+        overflow: hidden;
+        padding: 56px 22px 92px;
+        background: linear-gradient(180deg, #5b5aa6 0%, #a28bd0 38%, #f2a0a6 70%, #ffc48c 100%);
+        color: var(--cream);
+        text-align: center;
+      }
+
+      .dusk::before {
+        content: "";
+        position: absolute;
+        left: 50%;
+        bottom: 40px;
+        width: 120px;
+        height: 120px;
+        margin-left: -150px;
+        border-radius: 50%;
+        background: radial-gradient(circle, #fff4cf 0 36%, rgba(255, 210, 154, 0.45) 37% 60%, transparent 61%);
+      }
+
+      .dusk::after {
+        content: "";
+        position: absolute;
+        left: -10%;
+        right: -10%;
+        bottom: -60px;
+        height: 120px;
+        border-radius: 50% 50% 0 0;
+        background: var(--paper);
+        border-top: 4px solid var(--ink);
+      }
+
+      .dusk .app {
+        position: relative;
+        z-index: 1;
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+      }
+
+      .dusk h1 {
+        position: relative;
+        z-index: 1;
+        margin-top: 8px;
+        font-size: 36px;
+        line-height: 1.15;
+        font-weight: 900;
+        color: var(--cream);
+        text-shadow: 0 0 0 var(--ink), 2px 2px 0 var(--ink), -2px 2px 0 var(--ink), 2px -2px 0 var(--ink), -2px -2px 0 var(--ink);
+      }
+
+      .dusk .lead {
+        position: relative;
+        z-index: 1;
+        max-width: 560px;
+        margin: 14px auto 0;
+        font-size: 15px;
+        color: #fffdf6;
+      }
+
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 8px 22px 40px;
+      }
+
+      .stairs {
+        position: relative;
+        list-style: none;
+        padding-left: 58px;
+      }
+
+      .stairs::before {
+        content: "";
+        position: absolute;
+        top: 10px;
+        bottom: 10px;
+        left: 20px;
+        border-left: 3px dashed var(--lav);
+      }
+
+      .stairs > li {
+        position: relative;
+        margin-bottom: 30px;
+      }
+
+      h2 {
+        font-size: 20px;
+        line-height: 1.3;
+        margin-bottom: 8px;
+      }
+
+      h2 .no {
+        position: absolute;
+        left: -58px;
+        top: -4px;
+        width: 42px;
+        height: 42px;
+        border: 3px solid var(--ink);
+        border-radius: 50%;
+        background: var(--sun);
+        color: var(--ink);
+        font-size: 17px;
+        font-weight: 900;
+        line-height: 36px;
+        text-align: center;
+      }
+
+      p {
+        margin-bottom: 10px;
+        color: var(--soft);
+      }
+
+      ul {
+        margin: 0 0 12px 20px;
+        color: var(--soft);
+      }
+
+      li li {
+        margin-bottom: 4px;
+      }
+
+      strong {
+        color: var(--ink);
+      }
+
+      a {
+        color: var(--teal);
+        font-weight: 700;
+      }
+
+      footer {
+        border-top: 3px solid var(--ink);
+        background: var(--cream);
+        padding: 22px;
+        text-align: center;
+        font-size: 14px;
+      }
+
+      footer nav a {
+        display: inline-block;
+        margin: 0 10px;
+      }
+
+      .cards {
+        display: grid;
+        gap: 14px;
+        margin-top: 18px;
+      }
+
+      .card {
+        display: block;
+        border: 3px solid var(--ink);
+        border-radius: 18px;
+        background: var(--cream);
+        padding: 16px 18px;
+        text-decoration: none;
+        color: var(--ink);
+        box-shadow: 0 5px 0 var(--ink);
+      }
+
+      .card b {
+        display: block;
+        font-size: 18px;
+      }
+
+      .card span {
+        color: var(--soft);
+        font-weight: 400;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="dusk">
+      <p class="app">Pawsudoku Master</p>
+      <h1>Terms of Use</h1>
+      <p class="lead">The house rules for playing on Sunnyside Hill, written as plainly as a note pinned to the board.</p>
+    </header>
+    <main>
+      <ol class="stairs">
+        <li>
+          <section>
+            <h2><span class="no">1</span> Welcome to the hill</h2>
+            <p>These Terms of Use describe the agreement between you and the team behind Pawsudoku Master for your use of the game. By opening and playing the game you agree to these terms. If any part of them does not suit you, please stop using the game and remove it from your device.</p>
+          </section>
+        </li>
+        <li>
+          <section>
+            <h2><span class="no">2</span> What the game is</h2>
+            <p>Pawsudoku Master is a puzzle game. Each flat is a six by six floor plan divided into six rooms, and you seat one of each of six cats in every row, every column and every room. Episodes add tempers: a cat who must sit next to a food bowl, one who only sits in boxes, one who avoids the litter tray, two who refuse to sit side by side and one who only naps in the sun.</p>
+            <p>A cat placed in the wrong seat knocks a flower pot off the windowsill, and the pots still standing when the flat is settled decide its star rating. A rule book on the windowsill explains every rule with small pictures. Tools on the floor help along the way: notes for pencil marks, a laser pointer that marks a tile you can solve, catnip that settles one cat and a lint roller that clears your notes.</p>
+            <p>Around the puzzles you will find the Hill Map, the Tenant Files, the Snack Machine, the Evening Edition, the doorstep visitor, the Fish Flags and the Fuse Box. Together they make up the game and are covered by these terms.</p>
+          </section>
+        </li>
+        <li>
+          <section>
+            <h2><span class="no">3</span> Your progress and game items</h2>
+            <p>Dried fish, laser pointers, catnip, tuna cans, spare pots, stars, hearts, trinkets and flags are game items. You earn them by playing and you spend or use them inside the game. They exist to make the hill more fun and are tied to the copy of the game on your device.</p>
+            <p>Your progress is saved on your device as described in our Privacy Policy. Because it lives there, removing the game or resetting your device also removes your progress, so please keep that in mind before you do either.</p>
+            <p>Evening features such as the Evening Edition and the doorstep visitor follow the date on your device. Moving the clock forward or back can make the visitor start her week again or change which edition is printed, so the hill works best when your device keeps the correct date.</p>
+          </section>
+        </li>
+        <li>
+          <section>
+            <h2><span class="no">4</span> Playing fairly</h2>
+            <p>We want the hill to stay a calm place to think. When you use the game, please:</p>
+            <ul>
+              <li>use it for your own personal enjoyment;</li>
+              <li>leave the game files, code and artwork as they are, without copying, altering, decompiling or redistributing them;</li>
+              <li>use the game in line with the laws that apply where you live;</li>
+              <li>let us know at our address if you find a bug, rather than relying on it to gain items.</li>
+            </ul>
+          </section>
+        </li>
+        <li>
+          <section>
+            <h2><span class="no">5</span> Ownership of the game</h2>
+            <p>The game, including its puzzles, characters, names, artwork, music, sound effects, text and code, belongs to the team behind Pawsudoku Master and is protected by copyright and other laws. We give you a personal, revocable licence to install the game and play it on devices you own or control, in line with the rules of the App Store you downloaded it from.</p>
+            <p>Cat names such as Marmalade, Soot, Duchess, Tiger, Pepper and Mochi, and places such as Sunnyside Hill, are part of the game world and are used here as original characters and settings.</p>
+          </section>
+        </li>
+        <li>
+          <section>
+            <h2><span class="no">6</span> Your feedback</h2>
+            <p>We love hearing from players. If you send us ideas, suggestions or reports at <a href="mailto:Vikrantghosh@icloud.com">Vikrantghosh@icloud.com</a>, you allow us to use them to improve the game, freely and without owing you anything for them. We will always treat your message with care and answer when we can.</p>
+          </section>
+        </li>
+        <li>
+          <section>
+            <h2><span class="no">7</span> Updates and availability</h2>
+            <p>We keep working on the game. Updates may add flats, tempers or pages, rebalance rewards, change how something looks or retire a feature that is no longer useful. Some updates may be needed to keep playing, and the App Store on your device will offer them to you.</p>
+            <p>We aim to keep the game running smoothly on supported versions of iOS, and we will fix problems as we learn about them. If a future version of iOS changes how the game behaves, we will work on an update as quickly as we reasonably can.</p>
+          </section>
+        </li>
+        <li>
+          <section>
+            <h2><span class="no">8</span> The game as it is</h2>
+            <p>We put a lot of care into every flat, and we check every puzzle so that it has exactly one solution that can be reached by reasoning. Even so, the game is provided as it is and as available. To the extent the law allows, the promises we make about the game are the ones written in these terms.</p>
+          </section>
+        </li>
+        <li>
+          <section>
+            <h2><span class="no">9</span> Limits of responsibility</h2>
+            <p>To the extent the law allows, the team behind Pawsudoku Master is responsible only for direct harm that is a foreseeable result of a breach of these terms. Responsibility that the law of your country keeps in place stays in place, and you keep all of the rights that consumer law gives you.</p>
+            <p>Please take normal care while playing, such as resting your eyes during long sessions and keeping an eye on your surroundings when you play on the move.</p>
+          </section>
+        </li>
+        <li>
+          <section>
+            <h2><span class="no">10</span> Changes to these terms</h2>
+            <p>We may update these terms when the game changes or when the law requires it. The updated terms will be published on this page and apply from the moment they are posted. If you keep playing after an update, you accept the updated terms.</p>
+          </section>
+        </li>
+        <li>
+          <section>
+            <h2><span class="no">11</span> Contact</h2>
+            <p>If you have a question about these terms or about the game, please write to us at <a href="mailto:Vikrantghosh@icloud.com">Vikrantghosh@icloud.com</a>. A short note is plenty, and we reply to every message.</p>
+          </section>
+        </li>
+      </ol>
+    </main>
+    <footer>
+      <nav>
+        <a href="../">Home</a>
+        <a href="../privacy/">Privacy Policy</a>
+      </nav>
+      <p>Questions? Write to <a href="mailto:Vikrantghosh@icloud.com">Vikrantghosh@icloud.com</a></p>
+    </footer>
+  </body>
+</html>

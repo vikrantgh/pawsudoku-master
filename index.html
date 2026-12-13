@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pawsudoku Master · Pawsudoku Master</title>
+    <style>
+      :root {
+        --ink: #3b2a2e;
+        --soft: #6d5658;
+        --cream: #fff4e2;
+        --paper: #fffaf1;
+        --coral: #f0686a;
+        --teal: #2e8c8c;
+        --sun: #ffd45c;
+        --lav: #9c8fd6;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        background: var(--paper);
+        color: var(--ink);
+        font: 16px/1.75 -apple-system, "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+      }
+
+      .dusk {
+        position: relative;
+        overflow: hidden;
+        padding: 56px 22px 92px;
+        background: linear-gradient(180deg, #5b5aa6 0%, #a28bd0 38%, #f2a0a6 70%, #ffc48c 100%);
+        color: var(--cream);
+        text-align: center;
+      }
+
+      .dusk::before {
+        content: "";
+        position: absolute;
+        left: 50%;
+        bottom: 40px;
+        width: 120px;
+        height: 120px;
+        margin-left: -150px;
+        border-radius: 50%;
+        background: radial-gradient(circle, #fff4cf 0 36%, rgba(255, 210, 154, 0.45) 37% 60%, transparent 61%);
+      }
+
+      .dusk::after {
+        content: "";
+        position: absolute;
+        left: -10%;
+        right: -10%;
+        bottom: -60px;
+        height: 120px;
+        border-radius: 50% 50% 0 0;
+        background: var(--paper);
+        border-top: 4px solid var(--ink);
+      }
+
+      .dusk .app {
+        position: relative;
+        z-index: 1;
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+      }
+
+      .dusk h1 {
+        position: relative;
+        z-index: 1;
+        margin-top: 8px;
+        font-size: 36px;
+        line-height: 1.15;
+        font-weight: 900;
+        color: var(--cream);
+        text-shadow: 0 0 0 var(--ink), 2px 2px 0 var(--ink), -2px 2px 0 var(--ink), 2px -2px 0 var(--ink), -2px -2px 0 var(--ink);
+      }
+
+      .dusk .lead {
+        position: relative;
+        z-index: 1;
+        max-width: 560px;
+        margin: 14px auto 0;
+        font-size: 15px;
+        color: #fffdf6;
+      }
+
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 8px 22px 40px;
+      }
+
+      .stairs {
+        position: relative;
+        list-style: none;
+        padding-left: 58px;
+      }
+
+      .stairs::before {
+        content: "";
+        position: absolute;
+        top: 10px;
+        bottom: 10px;
+        left: 20px;
+        border-left: 3px dashed var(--lav);
+      }
+
+      .stairs > li {
+        position: relative;
+        margin-bottom: 30px;
+      }
+
+      h2 {
+        font-size: 20px;
+        line-height: 1.3;
+        margin-bottom: 8px;
+      }
+
+      h2 .no {
+        position: absolute;
+        left: -58px;
+        top: -4px;
+        width: 42px;
+        height: 42px;
+        border: 3px solid var(--ink);
+        border-radius: 50%;
+        background: var(--sun);
+        color: var(--ink);
+        font-size: 17px;
+        font-weight: 900;
+        line-height: 36px;
+        text-align: center;
+      }
+
+      p {
+        margin-bottom: 10px;
+        color: var(--soft);
+      }
+
+      ul {
+        margin: 0 0 12px 20px;
+        color: var(--soft);
+      }
+
+      li li {
+        margin-bottom: 4px;
+      }
+
+      strong {
+        color: var(--ink);
+      }
+
+      a {
+        color: var(--teal);
+        font-weight: 700;
+      }
+
+      footer {
+        border-top: 3px solid var(--ink);
+        background: var(--cream);
+        padding: 22px;
+        text-align: center;
+        font-size: 14px;
+      }
+
+      footer nav a {
+        display: inline-block;
+        margin: 0 10px;
+      }
+
+      .cards {
+        display: grid;
+        gap: 14px;
+        margin-top: 18px;
+      }
+
+      .card {
+        display: block;
+        border: 3px solid var(--ink);
+        border-radius: 18px;
+        background: var(--cream);
+        padding: 16px 18px;
+        text-decoration: none;
+        color: var(--ink);
+        box-shadow: 0 5px 0 var(--ink);
+      }
+
+      .card b {
+        display: block;
+        font-size: 18px;
+      }
+
+      .card span {
+        color: var(--soft);
+        font-weight: 400;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="dusk">
+      <p class="app">Pawsudoku Master</p>
+      <h1>Pawsudoku Master</h1>
+      <p class="lead">Cats with tempers. Flats to fill.</p>
+    </header>
+    <main>
+      <section>
+        <h2>A logic puzzle on a hill full of cats</h2>
+        <p>Seat six cats with six tempers into every row, column and room of each flat. Light the lanterns house by house, read the Evening Edition, greet the doorstep visitor and get to know every tenant.</p>
+        <div class="cards">
+          <a class="card" href="privacy/"><b>Privacy Policy</b><span>What the game keeps on your iPhone and why.</span></a>
+          <a class="card" href="terms/"><b>Terms of Use</b><span>The house rules for playing on the hill.</span></a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <nav>
+        <a href="privacy/">Privacy Policy</a>
+        <a href="terms/">Terms of Use</a>
+      </nav>
+      <p>Questions? Write to <a href="mailto:Vikrantghosh@icloud.com">Vikrantghosh@icloud.com</a></p>
+    </footer>
+  </body>
+</html>
